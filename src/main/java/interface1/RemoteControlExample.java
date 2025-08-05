@@ -8,7 +8,7 @@ public class RemoteControlExample {
 //		rc = new Audio();
 //		rc.setVolumme(5);
 		
-		rc = new RemoteControl() {
+		rc = new RemoteControl() { //익명의 구현 객체 생성
 			int volume;
 			
 			@Override
